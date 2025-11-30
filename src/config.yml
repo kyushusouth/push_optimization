@@ -1,0 +1,9 @@
+seed: 42
+time_slots: ["Morning", "Afternoon", "Evening", "Night"]
+contents: ["A", "B", "C"]
+n_users: 1000000
+n_samples_per_user: 5
+n_user_segments: 10
+max_optout_ratio: 0.01
+num_cols: ["age", "activity_level"]
+cat_cols: ["gender", "time_slot", "content"]
